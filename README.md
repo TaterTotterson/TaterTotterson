@@ -90,6 +90,7 @@ live channels.
 | [Tater Native Firmware](https://github.com/TaterTotterson/Tater-Native-Firmware) | Native voice-satellite firmware for supported embedded hardware. |
 | [Tater Echo Firmware](https://github.com/TaterTotterson/Tater-Echo-Firmware) | Turns supported Amazon Echo devices into Tater voice satellites, with guided installation, OTA updates, and a custom Tater interface on Echo Show. |
 | [Tater Linux Satellite](https://github.com/TaterTotterson/Tater-Linux-Satellite) | Voice and persistent-music satellite runtime for Linux computers, Raspberry Pi systems, and robots. |
+| [Tater SAT1 RPi](https://github.com/TaterTotterson/Tater-SAT1-RPi) | Ready-to-flash satellite-only and Tater Embedded images for the Satellite1 HAT with a Raspberry Pi. |
 | [ThirdReality Voice Firmware](https://github.com/TaterTotterson/Tater-ThirdReality-Voice-Firmware) | Tater-native firmware, provisioning, signed OTA updates, and recovery support for the ThirdReality Voice & Music Assistant. |
 | [Home Assistant Satellite Bridge](https://github.com/TaterTotterson/Tater-Home-Assistant-Satellites) | Lets Tater Native voice satellites work directly with Home Assistant Assist. |
 | [Tater Wake Words](https://github.com/TaterTotterson/Tater-Wake-Words) | Ready-to-use wake-word catalog with automated requests for users who cannot train their own models. |
