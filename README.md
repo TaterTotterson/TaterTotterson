@@ -12,6 +12,9 @@
   <p>
     <a href="https://taterassistant.com"><img alt="Tater website" src="https://img.shields.io/badge/Website-taterassistant.com-FF7A18?style=for-the-badge"></a>
     <a href="https://tatertube.tv"><img alt="Tater Tube website" src="https://img.shields.io/badge/Tater_Tube-tatertube.tv-FF7A18?style=for-the-badge"></a>
+    <a href="https://taterwakewords.com/">
+      <img alt="Tater Wake Words: browse or request a wake word" src="https://img.shields.io/badge/Tater%20Wake%20Words-Browse%20and%20Request-F28C28?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
+    </a>
     <a href="https://github.com/TaterTotterson/Tater"><img alt="Tater repository" src="https://img.shields.io/badge/GitHub-Tater-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
     <a href="https://github.com/TaterTotterson/Tater-Tube-Player"><img alt="Tater Tube Player repository" src="https://img.shields.io/badge/GitHub-Tater_Tube_Player-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
   </p>
