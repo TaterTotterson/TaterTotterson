@@ -20,19 +20,7 @@ Open-source projects for a local voice assistant, a self-hosted media library, a
 - **[Tater Integrations](https://github.com/TaterTotterson/Tater_Integrations)** connects Tater to supported devices and services.
 - **[Home Assistant add-ons](https://github.com/TaterTotterson/hassio-addons-tater)** install Tater and its supporting services from Home Assistant.
 
-## Tater Tube
-
-Start with **Tater Tube Server** on a Mac, Linux host, or NAS. Add your media, then pair a player with a six-digit code.
-
-| Project | What to use it for |
-| --- | --- |
-| [Tater Tube Server](https://github.com/TaterTotterson/tater-tube-server) | Organize movies, shows, and music. Build scheduled Tube TV channels and share ROMs and YouTube playlists with Retro. [Server setup](https://tatertube.tv/server/guide.html) |
-| [Tater Tube Player](https://github.com/TaterTotterson/Tater-Tube-Player) | Watch movies, shows, and Tube TV with a modern interface on Apple TV, Google TV, Android TV, Steam Deck, or Linux. [Player downloads](https://tatertube.tv/player/#player-downloads) |
-| [Tater Tube Retro](https://github.com/TaterTotterson/Tater-Tube-Retro) | Browse your media, play classic games with compatible save sync, and listen to music in a pixel-art interface. Runs on Raspberry Pi, supported Anbernic and TrimUI handhelds, Steam Deck, and Linux. [Retro downloads](https://tatertube.tv/images/) |
-
-Optional **Tater Tube Core** from Tater Shop adds personalized Watch and Play suggestions to Retro.
-
-## Voice satellites and wake words
+### Voice satellites and wake words
 
 Use a voice satellite to talk to Tater from another room. Start with the [supported devices guide](https://github.com/TaterTotterson/Tater#tater-voice-satellites).
 
@@ -50,6 +38,18 @@ Use a voice satellite to talk to Tater from another room. Start with the [suppor
 - **Model benchmarks.** [TaterBench results](https://tatertotterson.github.io/TaterBench/) · [TaterBench source](https://github.com/TaterTotterson/TaterBench)
 
 </details>
+
+## Tater Tube
+
+Start with **Tater Tube Server** on a Mac, Linux host, or NAS. Add your media, then pair a player with a six-digit code.
+
+| Project | What to use it for |
+| --- | --- |
+| [Tater Tube Server](https://github.com/TaterTotterson/tater-tube-server) | Organize movies, shows, and music. Build scheduled Tube TV channels and share ROMs and YouTube playlists with Retro. [Server setup](https://tatertube.tv/server/guide.html) |
+| [Tater Tube Player](https://github.com/TaterTotterson/Tater-Tube-Player) | Watch movies, shows, and Tube TV with a modern interface on Apple TV, Google TV, Android TV, Steam Deck, or Linux. [Player downloads](https://tatertube.tv/player/#player-downloads) |
+| [Tater Tube Retro](https://github.com/TaterTotterson/Tater-Tube-Retro) | Browse your media, play classic games with compatible save sync, and listen to music in a pixel-art interface. Runs on Raspberry Pi, supported Anbernic and TrimUI handhelds, Steam Deck, and Linux. [Retro downloads](https://tatertube.tv/images/) |
+
+Optional **Tater Tube Core** from Tater Shop adds personalized Watch and Play suggestions to Retro.
 
 ## License and trademarks
 
