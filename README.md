@@ -1,56 +1,71 @@
 <p align="center">
-  <a href="https://taterassistant.com">
-    <img src="https://raw.githubusercontent.com/TaterTotterson/Tater/main/images/tater-logo-primary.png" alt="Tater Assistant" width="340">
-  </a>
+  <a href="https://taterassistant.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TaterTotterson/Tater/main/images/tater-logo-primary.png">
+    <img src="https://raw.githubusercontent.com/TaterTotterson/Tater/main/images/tater-logo-light.png" alt="Tater Assistant website" width="39%" align="middle">
+  </picture></a>
+  &nbsp;&nbsp;
+  <a href="https://tatertube.tv"><img src="https://raw.githubusercontent.com/TaterTotterson/tater-tube-server/main/frontend/public/logo.png" alt="Tater Tube website" width="22%" align="middle"></a>
 </p>
 
-# Tater Totterson
+<h1 align="center">Tater Totterson</h1>
 
-Open-source projects for a local voice assistant, a self-hosted media library, and classic games. Run them on your own hardware.
+<p align="center">Open-source projects for voice control, home automation, streaming, and classic games.</p>
 
-[Tater Assistant website](https://taterassistant.com) · [Tater Tube website](https://tatertube.tv) · [All repositories](https://github.com/TaterTotterson?tab=repositories)
+<p align="center">
+  <a href="#tater-assistant"><strong>Tater&nbsp;Assistant</strong></a> ·
+  <a href="#tater-tube"><strong>Tater&nbsp;Tube</strong></a> ·
+  <a href="#voice-satellites">Satellites</a> ·
+  <a href="#companion-apps-and-remote-access">Apps</a> ·
+  <a href="#wake-words-and-developer-tools">Wake&nbsp;words&nbsp;&amp;&nbsp;tools</a>
+</p>
 
 ## Tater Assistant
 
-**Tater** is a local AI assistant for voice, vision, and smart-home control. Talk from your phone or a voice satellite, set up automations, play music, and choose which models run on your hub.
+Run a local AI assistant on your own hardware. Ask a question from your phone, dim the lights by voice, or set up a morning routine. You choose which models run on your hub.
 
-[Install Tater](https://github.com/TaterTotterson/Tater#install-tater) · [Get Little Spud for iOS](https://apps.apple.com/app/little-spud/id6781400718) · [Get Little Spud for Android](https://play.google.com/store/apps/details?id=com.tatertotterson.littlespud.android)
+**[Install Tater](https://github.com/TaterTotterson/Tater#install-tater)** · [First chat](https://github.com/TaterTotterson/Tater#start-your-first-chat) · [Website](https://taterassistant.com)
 
-- **[Tater Shop](https://github.com/TaterTotterson/Tater_Shop)** adds capabilities through Cores, Portals, and Verbas.
-- **[Tater Integrations](https://github.com/TaterTotterson/Tater_Integrations)** connects Tater to supported devices and services.
-- **[Home Assistant add-ons](https://github.com/TaterTotterson/hassio-addons-tater)** install Tater and its supporting services from Home Assistant.
+- **[Tater Integrations](https://github.com/TaterTotterson/Tater_Integrations)** connects your devices and services to Tater.
+- **[Tater Shop](https://github.com/TaterTotterson/Tater_Shop)** adds background services (Cores), chat connections (Portals), and tools (Verbas).
+- **[Home Assistant add-ons](https://github.com/TaterTotterson/hassio-addons-tater)** let you install Tater from Home Assistant.
 
-### Voice satellites and wake words
+### Voice satellites
 
-Use a voice satellite to talk to Tater from another room. Start with the [supported devices guide](https://github.com/TaterTotterson/Tater#tater-voice-satellites).
+Talk to Tater from another room with a microphone and speaker. [Find your device](https://github.com/TaterTotterson/Tater#tater-voice-satellites), install the matching software, then [pair your satellite](https://github.com/TaterTotterson/Tater/blob/main/docs/voice_satellites.md#pair-a-satellite).
 
-- **[Tater Native Firmware](https://github.com/TaterTotterson/Tater-Native-Firmware)** supports devices including Home Assistant Voice PE, Satellite1, and ReSpeaker.
-- **[Tater Echo Firmware](https://github.com/TaterTotterson/Tater-Echo-Firmware)** turns supported Amazon Echo devices into Tater voice satellites.
-- **[Tater Linux Satellite](https://github.com/TaterTotterson/Tater-Linux-Satellite)** runs on Linux computers, Raspberry Pi systems, and robots.
-- **[Tater Wake Words](https://taterwakewords.com/)** lets you browse or request wake words. [Wake-word catalog repository](https://github.com/TaterTotterson/Tater-Wake-Words)
+- **[Tater Native Firmware](https://github.com/TaterTotterson/Tater-Native-Firmware)** for Voice PE, standalone Satellite1, ReSpeaker XVF3800, and ESP32-S3-BOX-3.
+- **[Tater Echo Firmware](https://github.com/TaterTotterson/Tater-Echo-Firmware)** for supported, unlocked Amazon Echo, Dot, Show, and Spot devices.
+- **[ThirdReality firmware](https://github.com/TaterTotterson/Tater-ThirdReality-Voice-Firmware)** for the Voice & Music Assistant S420.
+- **[Satellite1 Raspberry Pi images](https://github.com/TaterTotterson/Tater-SAT1-RPi)** for the Satellite1 HAT.
+- **[Tater Linux Satellite](https://github.com/TaterTotterson/Tater-Linux-Satellite)** for a Linux PC, Raspberry Pi with a mic and speaker, or Reachy Mini.
 
-<details>
-<summary>More hardware, companion apps, and developer tools</summary>
+Already use Home Assistant? The **[Home Assistant Satellite Bridge](https://github.com/TaterTotterson/Tater-Home-Assistant-Satellites)** connects satellites to Assist or Mini-Tater without installing the full Tater app.
 
-- **Satellite images and firmware.** [Satellite1 Raspberry Pi images](https://github.com/TaterTotterson/Tater-SAT1-RPi) · [ThirdReality Voice &amp; Music Assistant firmware](https://github.com/TaterTotterson/Tater-ThirdReality-Voice-Firmware) · [Home Assistant Satellite Bridge](https://github.com/TaterTotterson/Tater-Home-Assistant-Satellites)
-- **Wake-word training.** [Apple Silicon](https://github.com/TaterTotterson/microWakeWord-Trainer-AppleSilicon) · [NVIDIA Docker](https://github.com/TaterTotterson/microWakeWord-Trainer-Nvidia-Docker) · [AMD Docker](https://github.com/TaterTotterson/microWakeWord-Trainer-AMD-Docker)
-- **Companion and remote access projects.** [Little Spud source](https://github.com/TaterTotterson/Little-Spud-App) · [Little Spud WebUI](https://github.com/TaterTotterson/Little-Spud-WebUI) · [Tater Tunnel](https://github.com/TaterTotterson/Tater_Tunnel) · [Cortana AI for XBMC4Xbox](https://github.com/TaterTotterson/skin.cortana.ai-xbmc)
-- **Model benchmarks.** [TaterBench results](https://tatertotterson.github.io/TaterBench/) · [TaterBench source](https://github.com/TaterTotterson/TaterBench)
+### Companion apps and remote access
 
-</details>
+- **[Little Spud](https://github.com/TaterTotterson/Little-Spud-App)** lets you talk or type to Tater on your phone. [iOS](https://apps.apple.com/app/little-spud/id6781400718) · [Android](https://play.google.com/store/apps/details?id=com.tatertotterson.littlespud.android) · [Pair your phone](https://github.com/TaterTotterson/Tater#little-spud-companion-app)
+- **[Little Spud WebUI](https://github.com/TaterTotterson/Little-Spud-WebUI)** brings Tater chat to your browser.
+- **[Tater Tunnel](https://github.com/TaterTotterson/Tater_Tunnel)** lets you reach home services while away using WireGuard and your own VPS.
+- **[Cortana AI for XBMC4Xbox](https://github.com/TaterTotterson/skin.cortana.ai-xbmc)** brings Tater chat and Tater Tube to the original Xbox.
 
 ## Tater Tube
 
-Start with **Tater Tube Server** on a Mac, Linux host, or NAS. Add your media, then pair a player with a six-digit code.
+Stream your own movies, shows, and music across your home. Build scheduled channels with Tube TV or play classic games on a handheld.
 
-| Project | What to use it for |
-| --- | --- |
-| [Tater Tube Server](https://github.com/TaterTotterson/tater-tube-server) | Organize movies, shows, and music. Build scheduled Tube TV channels and share ROMs and YouTube playlists with Retro. [Server setup](https://tatertube.tv/server/guide.html) |
-| [Tater Tube Player](https://github.com/TaterTotterson/Tater-Tube-Player) | Watch movies, shows, and Tube TV with a modern interface on Apple TV, Google TV, Android TV, Steam Deck, or Linux. [Player downloads](https://tatertube.tv/player/#player-downloads) |
-| [Tater Tube Retro](https://github.com/TaterTotterson/Tater-Tube-Retro) | Browse your media, play classic games with compatible save sync, and listen to music in a pixel-art interface. Runs on Raspberry Pi, supported Anbernic and TrimUI handhelds, Steam Deck, and Linux. [Retro downloads](https://tatertube.tv/images/) |
+**[Set up the server](https://tatertube.tv/server/guide.html)** · [Download Player](https://tatertube.tv/player/#player-downloads) · [Download Retro](https://tatertube.tv/images/) · [Website](https://tatertube.tv)
 
-Optional **Tater Tube Core** from Tater Shop adds personalized Watch and Play suggestions to Retro.
+- **[Tater Tube Server](https://github.com/TaterTotterson/tater-tube-server)** runs on a Mac or in Docker on Linux or a NAS. Add your media folders, then pair each player with a six-digit code. You can also share ROMs and YouTube playlists with Retro.
+- **[Tater Tube Player](https://github.com/TaterTotterson/Tater-Tube-Player)** is for watching movies, shows, and Tube TV on Apple TV, Google TV, Android TV, Steam Deck, or Linux.
+- **[Tater Tube Retro](https://github.com/TaterTotterson/Tater-Tube-Retro)** combines media and classic games in a pixel-art interface. Play on Raspberry Pi, supported Anbernic and TrimUI handhelds, Steam Deck, or Linux. Sync saves for compatible games.
 
-## License and trademarks
+If you use Tater Assistant, add **Tater Tube Core** from [Tater Shop](https://github.com/TaterTotterson/Tater_Shop) for personalized Watch and Play suggestions in Retro.
 
-This repository uses the [GNU Affero General Public License v3.0](LICENSE). See the [Tater Trademark Policy](TRADEMARKS.md) for names and logos.
+## Wake words and developer tools
+
+- **[Tater Wake Words](https://taterwakewords.com/)** lets you browse or request wake words for your satellites. [GitHub catalog](https://github.com/TaterTotterson/Tater-Wake-Words)
+- **Train your own wake word** on [Apple Silicon](https://github.com/TaterTotterson/microWakeWord-Trainer-AppleSilicon) or in Docker with [NVIDIA](https://github.com/TaterTotterson/microWakeWord-Trainer-Nvidia-Docker) or [AMD](https://github.com/TaterTotterson/microWakeWord-Trainer-AMD-Docker).
+- **[TaterBench](https://tatertotterson.github.io/TaterBench/)** compares the speed and accuracy of local AI models. [Run the benchmarks yourself](https://github.com/TaterTotterson/TaterBench)
+
+---
+
+[All repositories](https://github.com/TaterTotterson?tab=repositories) · [Profile license (AGPL v3.0)](https://github.com/TaterTotterson/TaterTotterson/blob/main/LICENSE) · [Tater Trademark Policy](https://github.com/TaterTotterson/TaterTotterson/blob/main/TRADEMARKS.md)
