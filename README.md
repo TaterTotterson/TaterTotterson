@@ -36,7 +36,7 @@ Talk to Tater from another room with a microphone and speaker. [Find your device
 
 Already use Home Assistant? The **[Home Assistant Satellite Bridge](https://github.com/TaterTotterson/Tater-Home-Assistant-Satellites)** connects satellites to Assist or Mini-Tater without installing the full Tater app.
 
-#### Wake words
+### Wake words
 
 - **[Tater Wake Words](https://taterwakewords.com/)** lets you browse or request wake words for your satellites. [GitHub catalog](https://github.com/TaterTotterson/Tater-Wake-Words)
 - **Train your own wake word** on [Apple Silicon](https://github.com/TaterTotterson/microWakeWord-Trainer-AppleSilicon) or in Docker with [NVIDIA](https://github.com/TaterTotterson/microWakeWord-Trainer-Nvidia-Docker) or [AMD](https://github.com/TaterTotterson/microWakeWord-Trainer-AMD-Docker).
