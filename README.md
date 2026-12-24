@@ -1,22 +1,17 @@
 <p align="center">
   <a href="https://taterassistant.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TaterTotterson/Tater/main/images/tater-logo-primary.png">
-    <img src="https://raw.githubusercontent.com/TaterTotterson/Tater/main/images/tater-logo-light.png" alt="Tater Assistant website" width="39%" align="middle">
+    <img src="https://raw.githubusercontent.com/TaterTotterson/Tater/main/images/tater-logo-light.png" alt="Tater Assistant website" width="340">
   </picture></a>
-  &nbsp;&nbsp;
-  <a href="https://tatertube.tv"><img src="https://raw.githubusercontent.com/TaterTotterson/tater-tube-server/main/frontend/public/logo.png" alt="Tater Tube website" width="22%" align="middle"></a>
 </p>
-
-<h1 align="center">Tater Totterson</h1>
-
-<p align="center">Open-source projects for voice control, home automation, streaming, and classic games.</p>
 
 <p align="center">
   <a href="#tater-assistant"><strong>Tater&nbsp;Assistant</strong></a> ·
   <a href="#tater-tube"><strong>Tater&nbsp;Tube</strong></a> ·
   <a href="#voice-satellites">Satellites</a> ·
+  <a href="#wake-words">Wake&nbsp;words</a> ·
   <a href="#companion-apps-and-remote-access">Apps</a> ·
-  <a href="#wake-words-and-developer-tools">Wake&nbsp;words&nbsp;&amp;&nbsp;tools</a>
+  <a href="#developer-tools">Developer&nbsp;tools</a>
 </p>
 
 ## Tater Assistant
@@ -41,6 +36,11 @@ Talk to Tater from another room with a microphone and speaker. [Find your device
 
 Already use Home Assistant? The **[Home Assistant Satellite Bridge](https://github.com/TaterTotterson/Tater-Home-Assistant-Satellites)** connects satellites to Assist or Mini-Tater without installing the full Tater app.
 
+#### Wake words
+
+- **[Tater Wake Words](https://taterwakewords.com/)** lets you browse or request wake words for your satellites. [GitHub catalog](https://github.com/TaterTotterson/Tater-Wake-Words)
+- **Train your own wake word** on [Apple Silicon](https://github.com/TaterTotterson/microWakeWord-Trainer-AppleSilicon) or in Docker with [NVIDIA](https://github.com/TaterTotterson/microWakeWord-Trainer-Nvidia-Docker) or [AMD](https://github.com/TaterTotterson/microWakeWord-Trainer-AMD-Docker).
+
 ### Companion apps and remote access
 
 - **[Little Spud](https://github.com/TaterTotterson/Little-Spud-App)** lets you talk or type to Tater on your phone. [iOS](https://apps.apple.com/app/little-spud/id6781400718) · [Android](https://play.google.com/store/apps/details?id=com.tatertotterson.littlespud.android) · [Pair your phone](https://github.com/TaterTotterson/Tater#little-spud-companion-app)
@@ -60,11 +60,9 @@ Stream your own movies, shows, and music across your home. Build scheduled chann
 
 If you use Tater Assistant, add **Tater Tube Core** from [Tater Shop](https://github.com/TaterTotterson/Tater_Shop) for personalized Watch and Play suggestions in Retro.
 
-## Wake words and developer tools
+## Developer tools
 
-- **[Tater Wake Words](https://taterwakewords.com/)** lets you browse or request wake words for your satellites. [GitHub catalog](https://github.com/TaterTotterson/Tater-Wake-Words)
-- **Train your own wake word** on [Apple Silicon](https://github.com/TaterTotterson/microWakeWord-Trainer-AppleSilicon) or in Docker with [NVIDIA](https://github.com/TaterTotterson/microWakeWord-Trainer-Nvidia-Docker) or [AMD](https://github.com/TaterTotterson/microWakeWord-Trainer-AMD-Docker).
-- **[TaterBench](https://tatertotterson.github.io/TaterBench/)** compares the speed and accuracy of local AI models. [Run the benchmarks yourself](https://github.com/TaterTotterson/TaterBench)
+**[TaterBench](https://tatertotterson.github.io/TaterBench/)** compares the speed and accuracy of local AI models. [Run the benchmarks yourself](https://github.com/TaterTotterson/TaterBench)
 
 ---
 
